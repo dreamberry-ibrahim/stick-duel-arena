@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stick Duel Arena — OpenGame Game Jam #1</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>STICK DUEL ARENA</h1>
+      <p class="tag">1v1 stick-figure fighting &middot; best of 3 rounds &middot; 60 seconds a round</p>
+    </header>
+    <div class="stage">
+      <canvas id="game" width="960" height="540"></canvas>
+    </div>
+    <section class="controls-note" aria-label="Controls">
+      <div><strong>Move</strong> A / D</div>
+      <div><strong>Jump</strong> W</div>
+      <div><strong>Crouch</strong> S <span class="dim">(dodges heavy swings)</span></div>
+      <div><strong>Light</strong> J</div>
+      <div><strong>Heavy</strong> K</div>
+      <div><strong>Block</strong> L</div>
+      <div><strong>Dash</strong> Shift <span class="dim">or double-tap A / D</span></div>
+      <div><strong>Pause</strong> P</div>
+      <div><strong>Mute</strong> M</div>
+    </section>
+    <footer>
+      <p>Built for OpenGame Game Jam #1 &middot; pure HTML5 canvas, no libraries, sound synthesized live with WebAudio.</p>
+    </footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
